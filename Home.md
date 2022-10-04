@@ -1,6 +1,7 @@
 Welcome to the Bartleby wiki!
 
 Entrega 1:
+[Documento de planeacion_Bartleby_JJSVDev.pdf](https://github.com/FundamentosIngSw2230/Bartleby/files/9709495/Documento.de.planeacion_Bartleby_JJSVDev.pdf)
 
 
 Anexo 1:
